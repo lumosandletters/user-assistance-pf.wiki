@@ -1,3 +1,7 @@
+# Table of contents
+1. [Title of this document](#Title-of-this-document)
+2. [Subtitle of this document](#This-is-my-subtitle)
+
 # Title of this document
 
 ## This is my subtitle
@@ -11,6 +15,12 @@ And this is my documentation
 | c | 1c | 2c | 3c |
 
 ![This is a picture of two cats](https://raw.githubusercontent.com/lumosandletters/user-assistance-pf/main/cats_portfolio.jpg)
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
+</div>
 
 ## Contact details
 
