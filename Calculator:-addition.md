@@ -2,6 +2,10 @@
 
 2. Click on the calculator icon: [insert icon]
 
-3. When the calculator has opened, use the number and "+" buttons to type in your sum.
+3. Press the first number.
 
-4. Press the "=" button to show the outcome.
+4. Press the "+" button.
+
+5. Press the second number.
+
+6. Press the "=" button to show the outcome.
